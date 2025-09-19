@@ -16,6 +16,6 @@
 ## التثبيت
 
 ```bash
-git clone https://github.com/yourusername/CryptoScanner-Halal.git
+git clone https://github.com/rnajy290@gmail.com/CryptoScanner-Halal.git
 cd CryptoScanner-Halal
 pip install -r requirements.txt
