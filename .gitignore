@@ -1,0 +1,6 @@
+.env
+trades_log.csv
+trades_log.xlsx
+__pycache__/
+*.pyc
+.DS_Store
